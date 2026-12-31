@@ -4,6 +4,7 @@ using System.Threading.Tasks;
 using EFT;
 using EFT.UI;
 using HarmonyLib;
+using SPTushonka.Reflection.Il2Cpp;
 using SPTushonka.Reflection.Patching;
 
 namespace NoScavSelect.Patches
@@ -59,7 +60,7 @@ namespace NoScavSelect.Patches
                 menu._raidSettings.Side = ESideType.Pmc;
             }
 
-            bool ready = await matchmaker.WaitForMatchmakerInitialization();
+            bool ready = await matchmaker.WaitForMatchmakerInitialization().AsManaged();
             if (!ready)
             {
                 Plugin.LogSource.LogWarning("[No Scav Select] matchmaker init failed; side selection was not skipped.");

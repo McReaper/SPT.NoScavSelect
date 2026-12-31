@@ -1,5 +1,7 @@
 # SPT.NoScavSelect
 
+**SPT 5.0 fork** — The side selection shortcut waits for matchmaker initialization through the IL2CPP task adapter.
+
 Client mod for **SPT 5.0** that skips the PMC/Scav selection screen: pressing **Play** takes you straight to map selection as a PMC.
 
 Port of [vibrantrida/no-scav-select](https://gitlab.com/vibrantrida/no-scav-select) (0BSD), updated for SPT 5.0's IL2CPP client.
